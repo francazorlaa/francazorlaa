@@ -1,6 +1,6 @@
 # Francisco Cazorla Hernández
 
-Ingeniero de software e Intelgiencia Artificial aplicada. Graduado en Ingeniería en Tecnologías de la Telecomunicación con mención en Telemática por la Universidad de Las Palmas de Gran Canaria (ULPGC) y con el máster habilitante por la Universitat Oberta de Catalunya (UOC) en curso.
+Ingeniero de software e Inteligencia Artificial aplicada. Graduado en Ingeniería en Tecnologías de la Telecomunicación con mención en Telemática por la Universidad de Las Palmas de Gran Canaria (ULPGC) y con el máster habilitante por la Universitat Oberta de Catalunya (UOC) en curso.
 
 Integro modelos de lenguaje (LLM), locales y en la nube, en flujos de datos y en aplicaciones web y móviles. Programo con agentes de IA y compruebo su código con pruebas automáticas e integración continua.
 
